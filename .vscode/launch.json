@@ -1,8 +1,0 @@
-{
- "version":"0.2.0",
- "configurations":[
-  {"name":"FootBooking","type":"java","request":"launch","mainClass":"foot.Main",
-   "cwd":"${workspaceFolder}","console":"integratedTerminal",
-   "classPaths":["${workspaceFolder}/src/main/resources","$Auto"]}
- ]
-}

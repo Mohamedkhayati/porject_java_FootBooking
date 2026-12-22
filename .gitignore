@@ -1,6 +1,0 @@
-bin/
-out/
-build/
-*.db*
-*.log
-*.class
